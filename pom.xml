@@ -9,9 +9,9 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.csc340</groupId>
-	<artifactId>crud-jpa-demo</artifactId>
+	<artifactId>Animalemporium</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>crud-jpa-demo</name>
+	<name>Animalemporium</name>
 	<description>Demo CRUD API project for Spring Boot using JPA</description>
 	<url/>
 	<licenses>
