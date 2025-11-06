@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aliyah's Animal Emporium</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-secondary text-white">
+
+    <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#"><em>Aliyah's Animal Emporium</em></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="Web app">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="animal-details">Details</a></li>
+          <li class="nav-item"><a class="nav-link" href="about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="new animal">Add New Animal</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+
+   <!-- Page Header -->
+  <div class="container text-center my-4">
+    <h2><em>Welcome to Aliyah's Animal Emporium!</em></h2>
+    <p>Come meet my adorable animals!</p>
+
+     <!-- Search Row only -->
+    <div class="d-flex justify-content-center my-3">
+      <input type="text" class="form-control w-50 me-2" placeholder="Search by species or name" id="searchInput">
+    </div>
+  </div>
+    <!-- Animal Cards Grid -->
+    <div class="container">
+      <div class="row row-cols-1 row-cols-md-3 g-4" id="animalCards">
+        <!-- Example Animal Card -->
+        <div class="col">
+          <div class="card h-100">
+            <img src="https://cdn.shopify.com/s/files/1/0641/1596/6124/files/92.png?v=1713414341" class="card-img-top" alt="Animal Image">
+            <div class="card-body">
+              <h5 class="card-title">Luna</h5>
+              <p class="card-text">Species: White Tiger</p>
+              <p class="card-text">Age: 2 years old</p>
+              <p class="card-text">Description: A lazy lovable big cat. That loves to nap in the sun and play with her toys.</p>
+            </div>
+            <div class="card-footer d-flex justify-content-center">
+              <a href="animal-details" class="btn btn-primary btn-sm">Explore</a>
+            </div>
+          </div>
+        </div>
+        <!-- Repeat similar blocks for more animal cards -->
+        <div class="col">
+          <div class="card h-100">
+            <img src="https://stabledays.typepad.com/.a/6a00e553bd675c883401116863a8f0970c-pi" class="card-img-top" alt="Animal Image">
+            <div class="card-body">
+              <h5 class="card-title">Maximus</h5>
+              <p class="card-text">Species: Horse</p>
+              <p class="card-text">Age: 3 years old</p>
+              <p class="card-text">Description: A majestic stallion that loves to run free in the fields.</p>
+            </div>
+            <div class="card-footer d-flex justify-content-center">
+              <a href="animal-details" class="btn btn-primary btn-sm">Explore</a>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100">
+            <img src="https://i.redd.it/our-husky-turned-1-year-old-today-v0-hp0f8ma9vm8e1.jpg?width=3024&format=pjpg&auto=webp&s=46f94f32f8cbbde5e9ba06e5db4b1cf75d96db93" class="card-img-top" alt="Animal Image">
+            <div class="card-body">
+              <h5 class="card-title">Bella</h5>
+              <p class="card-text">Species: Husky</p>
+              <p class="card-text">Age: 1 year old</p>
+              <p class="card-text">Description: A playful and gentle husky that is friendly to all. She interacts with everyone she meets.</p>
+            </div>
+            <div class="card-footer d-flex justify-content-center">
+              <a href="animal-details" class="btn btn-primary btn-sm">Explore</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card h-100">
+            <img src="https://img.hobbyfarms.com/farm-yard-3096524_1280.jpg" class="card-img-top" alt="Animal Image">
+            <div class="card-body">
+              <h5 class="card-title">Charlie and Lola</h5>
+              <p class="card-text">Species: Pigs </p>
+              <p class="card-text">Age: 4 year olds </p>
+              <p class="card-text">Description: Some calm cool pigs that love to lounge in the sun. But they also enjoy playing in the mud, so don't get too close.</p>
+            </div>
+            <div class="card-footer d-flex justify-content-center">
+              <a href="animal-details" class="btn btn-primary btn-sm">Explore</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+            <div class="card h-100">
+            <img src="https://s3.amazonaws.com/cms.ipressroom.com/173/files/20188/5ba1a0232cfac23a32022605_WH_AS/WH_AS_mid.jpg" class="card-img-top" alt="Animal Image">
+            <div class="card-body">
+                <h5 class="card-title">Mogli</h5>
+                <p class="card-text">Species: Capuchin Monkey</p>
+                <p class="card-text">Age: 2 years old</p>
+                <p class="card-text">Description: A cute and cuddly monkey that can be very sneaky and loves to play tricks on people. </p>
+            </div>
+            <div class="card-footer d-flex justify-content-center">
+                <a href="animal-details" class="btn btn-primary btn-sm">Explore</a>
+            </div>
+            </div>
+        </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // Make search bar filter animal cards
+    document.getElementById('searchInput').addEventListener('input', function() {
+      const query = this.value.toLowerCase();
+      const cards = document.querySelectorAll('#animalCards .col');
+      cards.forEach(card => {
+        const text = card.textContent.toLowerCase();
+        card.style.display = text.includes(query) ? '' : 'none';
+      });
+    });
+  </script>
+</body>
+</html>
