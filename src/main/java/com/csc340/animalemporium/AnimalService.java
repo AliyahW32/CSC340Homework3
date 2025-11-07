@@ -34,6 +34,7 @@ public class AnimalService {
                     animal.setDescription(updatedAnimal.getDescription());
                     animal.setType(updatedAnimal.getType());
                     animal.setAge(updatedAnimal.getAge());
+                    animal.setImageUrl(updatedAnimal.getImageUrl());
                     animal.setAddedDate(updatedAnimal.getAddedDate());
                     return repository.save(animal);
                 })

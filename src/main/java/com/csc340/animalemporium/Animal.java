@@ -6,6 +6,7 @@ import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
+import org.springframework.format.annotation.DateTimeFormat;
 
 @Entity
 public class Animal {
@@ -23,6 +24,9 @@ public class Animal {
     // extra attributes
     private String type; // e.g. "Cow", "Pig", "Chicken"
     private int age;
+    @Column(length = 1024)
+    private String imageUrl;
+    @DateTimeFormat(pattern = "yyyy-MM-dd")
     private Date addedDate;
 
 
@@ -34,6 +38,11 @@ public class Animal {
         this.type = type;
         this.age = age;
         this.addedDate = addedDate;
+    }
+
+    public Animal(String name, String description, String type, int age, Date addedDate, String imageUrl) {
+        this(name, description, type, age, addedDate);
+        this.imageUrl = imageUrl;
     }
 
     // getters and setters
@@ -83,5 +92,13 @@ public class Animal {
 
     public void setAddedDate(Date addedDate) {
         this.addedDate = addedDate;
+    }
+
+    public String getImageUrl() {
+        return imageUrl;
+    }
+
+    public void setImageUrl(String imageUrl) {
+        this.imageUrl = imageUrl;
     }
 }
